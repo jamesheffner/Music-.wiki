@@ -24,10 +24,10 @@
 This app is designed to make the experience of learning and creating music simple and accessible by anyone with an apple device. It features a wide range of instruments, with lessons available for each instrument as well as for rhythm and for the in-app music creator, designed to make music creation simple and fun. 
 #### Audience
 [who is this app targeting?]
-This app is targeting people of any age with music interests, as the tutorials will be straight forward yet educational. 
+This app is targeting people of any age with music interests.
 #### Experience
 [how will your users interact with this app?]
-Normal users are able to access all of the tutorials for each instrument as well for general music concepts. They will also have access to a beatmaker, which contains notes from each instrument that can play for different lengths and can be layered over notes from other instruments/beats to create music. 
+Normal users are able to access all of the tutorials for each instrument as well for general music concepts. The will also have access to a beatmaker, which contains notes from each instrument that can play for different lengths and can be layered over notes from other instruments/beats to create music. 
 //MVP : includes rhythm tutorial. maybe other tutorials...
 
 [Back to top ^](#)
@@ -38,23 +38,27 @@ Normal users are able to access all of the tutorials for each instrument as well
 
 #### Screens
 * [list the different screens used in the app]
-Screens: Home screen(1st screen seen, contains an explanation of the app, has a button with a segue to a screen with a list of each tutorial), tutorial list screen(contains buttons to take you to each tutorial), Sample tutorial screen(gives explanation of the instrument/rhythm/ music element, is interactive, containing buttons that produce notes from that particular instrument) beatmaker screen(contains a beatmaker that has notes from each instrument included, which can be programmed to play for different lengths and can be layered with other instrument notes to create music) 
-//detail EVERY screen, do the same breakdown for views, controllers, models. BE SPECIFIC!
+* Home screen (1st screen seen, contains an explanation of the app, has a button with a segue to a screen with a list of each tutorial)
+* Tutorial list screen (contains cells to take you to each tutorial)
+* Sample tutorial screen(gives explanation of the instrument/rhythm/ music element, is interactive, containing buttons that produce notes from that particular instrument) 
+* Beat Maker screen (contains a beat maker that has notes from each instrument included, which can be programmed to play for different lengths and can be layered with other instrument notes to create music) 
 
 #### External services
-* [list which APIs or external services will your app use?]
-none 
+* N/A
+
 #### Views, View Controllers, and other Classes
 * Views 
-  * [list all views you will need]
-Home, each tutorial will need a view, mixer 
-  * [list all view controllers you will need]
-beatmaker view controller, navigation controller, tutorial view controller(1 per tutorial) 
-  * [list any other classes you will need]
-not sure? 
+  * Tutorial Cell - contains information on a given tutorial (name, picture, etc.) When clicked it will bring you to the actual tutorial. 
+// GENERALIZE ARCHITECTURE
+
+* Controllers 
+  * Beat maker view controller //DETAIL THESE!!!
+  * navigation controller
+  * tutorial view controller(1 per tutorial) 
+
 #### Data models
-* [list all Firebase data models your app will need]
-none needed 
+* N/A
+
 [Back to top ^](#)
 
 ---
