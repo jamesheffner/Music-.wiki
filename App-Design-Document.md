@@ -21,16 +21,14 @@
 
 #### Objective
 [explain the goal of the app]
-This app is designed to make the experience of learning and creating music simple and accessible by anyone with an apple device. It consists of several different groups of instruments, all of which have their entire range of notes available to create music with the mixer. 
+This app is designed to make the experience of learning and creating music simple and accessible by anyone with an apple device. It features a wide range of instruments, with lessons available for each instrument as well as for rhythm and for the in-app music creator, designed to make music creation simple and fun. 
 #### Audience
 [who is this app targeting?]
-This app is targeted to anyone who is interested in music creation or learning music, no previous experience necessary. //BE MORE GRANULAR / SPECIFIC
+This app is targeting people of any age with music interests, as the tutorials will be straight forward yet educational. 
 #### Experience
 [how will your users interact with this app?]
-Users are able to utilize the mixer included with this app to create music with notes from the included instruments. They are also able to learn about rhythm and chords from the included tutorials. 
-
+Normal users are able to access all of the tutorials for each instrument as well for general music concepts. They will also have access to a beatmaker, which contains notes from each instrument that can play for different lengths and can be layered over notes from other instruments/beats to create music. 
 //MVP : includes rhythm tutorial. maybe other tutorials...
-//Version 1.1: includes beatmaker.
 
 [Back to top ^](#)
 
@@ -40,19 +38,18 @@ Users are able to utilize the mixer included with this app to create music with 
 
 #### Screens
 * [list the different screens used in the app]
-The screens used in this app are a home page, which contains buttons which, when pressed, will take the user to their desired tutorial or to the mixer. The mixer will have its own designated screen, and each tutorial will as well. 
-
+Screens: Home screen(1st screen seen, contains an explanation of the app, has a button with a segue to a screen with a list of each tutorial), tutorial list screen(contains buttons to take you to each tutorial), Sample tutorial screen(gives explanation of the instrument/rhythm/ music element, is interactive, containing buttons that produce notes from that particular instrument) beatmaker screen(contains a beatmaker that has notes from each instrument included, which can be programmed to play for different lengths and can be layered with other instrument notes to create music) 
 //detail EVERY screen, do the same breakdown for views, controllers, models. BE SPECIFIC!
 
 #### External services
 * [list which APIs or external services will your app use?]
-
+none 
 #### Views, View Controllers, and other Classes
-* Views
+* Views 
   * [list all views you will need]
 Home, each tutorial will need a view, mixer 
   * [list all view controllers you will need]
-navigation controller, sound? 
+beatmaker view controller, navigation controller, tutorial view controller(1 per tutorial) 
   * [list any other classes you will need]
 not sure? 
 #### Data models
@@ -67,10 +64,21 @@ none needed
 
 #### Week 1
 _planning your app_
-* MONDAY: do blah for 4 HOURS, do smah for 2 HOUR ... 
-* TUESDAY
+* MONDAY: Make the home page, complete with the button that directs to a scene containing a list of all tutorials, a button that directs to the beatmaker, and a brief explanation of the app(1.5 hours) 
+Make the tutorial list page with buttons that will direct to each specific tutorial (1 hours) 
+Research for specific instruments and rhythm teaching methods, take notes on key elements that will be beneficial to the user(don't overcomplicate) (2 hours) 
+* TUESDAY Create the beatmaker page/ research how to make the beatmaker( 1.5 hours) 
+write each tutorial (3 hours) 
+Begin making beatmaker 
 * WEDNESDAY
+compile all sound files (1 hour) 
+begin making the beatmaker(3 hours) 
+make one tutorial screen (2 hours) 
 * THURSDAY
+continue to make the beatmaker(3 hours) 
+edit tutorial(1 hour) 
+begin creating other tutorial(2 hours) 
+import sound files into the project 
 * FRIDAY
 
 #### Week 2
