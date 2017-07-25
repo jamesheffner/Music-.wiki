@@ -70,8 +70,9 @@ Normal users are able to access all of the tutorials for each instrument as well
 _planning your app_
 * MONDAY: Make the home page, complete with the button that directs to a scene containing a list of all tutorials, a button that directs to the beatmaker, and a brief explanation of the app(1.5 hours) 
 Make the tutorial list page with buttons that will direct to each specific tutorial (1 hours) 
-Research for specific instruments and rhythm teaching methods, take notes on key elements that will be beneficial to the user(don't overcomplicate) (2 hours) 
-* TUESDAY Create the beatmaker page/ research how to make the beatmaker( 1.5 hours) 
+* TUESDAY 
+Research for specific instruments and rhythm teaching methods, take notes on key elements that will be beneficial to the user(don't overcomplicate) (2 hours)
+Create the beatmaker page/ research how to make the beatmaker( 1.5 hours) 
 write each tutorial (3 hours) 
 Begin making beatmaker 
 * WEDNESDAY
@@ -84,7 +85,8 @@ edit tutorial(1 hour)
 begin creating other tutorial(2 hours) 
 import sound files into the project 
 * FRIDAY
-
+review everything and make sure it is functional, thus far. (however long) 
+do miscellaneous work(rest of time)  
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
