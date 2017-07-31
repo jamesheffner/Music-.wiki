@@ -90,7 +90,9 @@ do miscellaneous work(rest of time)
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-
+Monday: Focus on Finishing the step sequencer; if completed, test functionality; if not, continue the sequencer the following day. 
+Tuesday: Finish the step sequencer if not finished the previous day. If finished, write the tutorial and add the different screens that correspond to each of the functions of the step sequencer. 
+Wednesday: 
 #### Week 3
 * [goals for the week]
 
